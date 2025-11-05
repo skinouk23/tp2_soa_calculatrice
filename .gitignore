@@ -1,0 +1,15 @@
+﻿# Maven
+target/
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
